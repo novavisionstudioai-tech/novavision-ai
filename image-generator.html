@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaVision AI Image Generator</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0B1026;color:#E6E8F0;font-family:Arial,sans-serif;text-align:center}
+header{padding:25px;color:#00D4FF;font-size:24px;font-weight:bold}
+main{max-width:650px;margin:auto;padding:20px}
+h1{font-size:34px}
+h1 span{color:#8B5CF6}
+p{color:#bbc5df;line-height:1.7}
+textarea,select{width:100%;padding:15px;border-radius:12px;border:1px solid #555b88;background:#171f42;color:white;font-size:16px}
+textarea{height:130px;margin-top:10px}
+label{display:block;text-align:left;margin:25px 0 10px;font-weight:bold}
+button{width:100%;padding:16px;margin-top:22px;border:0;border-radius:12px;background:linear-gradient(90deg,#8B5CF6,#00D4FF);color:white;font-size:17px;font-weight:bold}
+.preview{margin-top:28px;padding:40px 15px;border:1px dashed #646b9b;border-radius:15px;color:#bbc5df}
+a{color:#00D4FF}
+</style>
+</head>
+<body>
+<header>✦ NovaVision AI</header>
+<main>
+<h1>AI Image <span>Generator</span></h1>
+<p>Imagine it. Describe it. Create it.</p>
+<label for="prompt">Describe your image</label>
+<textarea id="prompt" placeholder="Describe the image you want to create..."></textarea>
+<label for="style">Choose image style</label>
+<select id="style">
+<option>Realistic</option>
+<option>3D Art</option>
+<option>Anime</option>
+<option>Fantasy</option>
+<option>Digital Art</option>
+</select>
+<button onclick="alert('AI generation connection coming soon!')">✦ Generate Image</button>
+<div class="preview">🎨<br><br>Your image will appear here.</div>
+<p><a href="index.html">← Back to homepage</a></p>
+</main>
+</body>
+</html>
